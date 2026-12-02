@@ -31,7 +31,7 @@ The look is inspired by the dithered GIFs on [fauux.neocities.org](https://fauux
 
 ## Using it
 
-Open `index.html` in a modern browser, or visit the hosted copy (see below). Then:
+Open `index.html` in a modern browser, or visit the hosted copy [here](https://github.com/Sunposter/GIF-Ditherer).
 
 1. Add images by dropping them onto the page, pasting them, or using **+ Add images**.
 2. Pick a palette and a dither method.
