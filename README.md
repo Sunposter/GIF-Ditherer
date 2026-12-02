@@ -23,28 +23,7 @@ The look is inspired by the dithered GIFs on [fauux.neocities.org](https://fauux
 - Error diffusion: Floyd–Steinberg, Atkinson, Jarvis–Judice–Ninke, Stucki, Burkes, Sierra, two-row Sierra and Sierra Lite.
 - Cell scale, **Pixel size** for chunky low-res blocks, bias and noise.
 - **Boil** re-dithers every frame so even a still image shimmers.
-
-**Cleaning up difficult images**
-- Background removal by colour, by bright areas or by dark areas.
-- Mask brush to hide or restore areas.
-- Black point, white point, gamma, brightness and contrast, with auto levels.
-- Equalise and an even-lighting filter for uneven light.
-- Smooth, sharpen, glow and vignette.
-- A pixel pencil in the palette colours to paint out stray pixels, with undo.
-
-**GIFs**
-- Add several images as frames. Animated GIFs split into frames in Chrome and Edge.
-- Set how long each frame holds.
-- Transitions: cut, crossfade, dither dissolve, dither wipe, fade via background.
-
-**Animation & Effects**
-- Pulse fade to black.
-- Flashing colours.
-- Row-tear, streak, wave and shake distortion.
-- VHS tracking roll.
-- TV static, which can be confined to a masked area.
-- Glitch slices, scanlines and despeckle.
-
+- 
 **Export**
 - Looping GIF, or the current frame as a PNG.
 - 1× to 4× pixel scaling.
@@ -58,29 +37,6 @@ Open `index.html` in a modern browser, or visit the hosted copy (see below). The
 2. Pick a palette and a dither method.
 3. Clean the picture up with the Brightness and Contrast and the Vignetting and Mask menus.
 4. Press **Animate** to preview, then **Export**.
-
-Keyboard shortcuts:
-
-| Key | Action |
-|---|---|
-| Space | Animate / pause |
-| ← / → | Previous / next frame |
-| B | Pixel pencil |
-| E | Unpaint |
-| H | Mask − |
-| R | Mask + |
-| I | Pick background colour |
-| [ / ] | Brush size down / up |
-| Ctrl+Z | Undo |
-
-## Hosting on GitHub Pages
-
-1. Create a new repository on GitHub and upload everything in this folder, keeping the `fonts` and `docs` folders.
-2. In the repository, go to **Settings → Pages**.
-3. Under **Build and deployment**, choose **Deploy from a branch**, then select `main` and `/ (root)`, and save.
-4. After a minute or so the tool is live at `https://<your-username>.github.io/<repository-name>/`.
-
-To run it locally instead, open `index.html` directly, or serve the folder with any static server, for example `python3 -m http.server`.
 
 ## Files
 
